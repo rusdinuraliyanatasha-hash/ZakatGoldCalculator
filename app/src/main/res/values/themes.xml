@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.ZakatGoldCalculator"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#D4AF37</item>
+        <item name="colorSecondary">#B8860B</item>
+
+    </style>
+
+    <style name="Theme.ZakatGoldCalculator"
+        parent="Base.Theme.ZakatGoldCalculator" />
+
+</resources>
